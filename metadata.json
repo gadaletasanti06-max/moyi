@@ -1,0 +1,6 @@
+{
+  "name": "Catálogo de Soluciones Lógicas",
+  "description": "Compendio de 20 situaciones planteadas con su propuesta de solución lógica en única oración y simuladores interactivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
