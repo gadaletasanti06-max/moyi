@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { ProposalWindow, THEME_STYLES } from '../data/proposals';
-import { FuncionView } from '../funciones';
+import { FuncionView } from './FuncionView';
 import { WindowIcon } from './WindowIcon';
 
 interface DedicatedWindowPageProps {
