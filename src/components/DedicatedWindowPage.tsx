@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { ProposalWindow, THEME_STYLES } from '../data/proposals';
-import { ProposalSimulator } from './ProposalSimulators';
+import { FuncionView } from '../funciones';
 import { WindowIcon } from './WindowIcon';
 
 interface DedicatedWindowPageProps {
@@ -94,7 +94,7 @@ export const DedicatedWindowPage: React.FC<DedicatedWindowPageProps> = ({
 
         {/* Interactive Workspace */}
         <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-xs">
-          <ProposalSimulator key={item.id} proposalId={item.id} />
+          <FuncionView key={item.id} id={item.id} />
         </section>
       </main>
     </div>
